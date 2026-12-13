@@ -1,38 +1,38 @@
 {
  "pvmag": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 10,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "energystorage": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 300,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "hydrogeninsight": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
-  "last_count": 40,
+  "last_count": 39,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "iea": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
-  "last_count": 27,
+  "last_count": 28,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "bnef": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 10,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "spglobal": {
   "last_ok": "",
@@ -42,11 +42,11 @@
   "checked": "2026-11-16"
  },
  "bjx": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "energypeople": {
   "last_ok": "",
@@ -57,24 +57,24 @@
  },
  "wallstcn-articles": {
   "last_ok": "2026-11-24",
-  "fail_streak": 19,
+  "fail_streak": 20,
   "last_count": 0,
   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "wallstcn-lives": {
   "last_ok": "2026-11-24",
-  "fail_streak": 19,
+  "fail_streak": 20,
   "last_count": 0,
   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "cls": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 30,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "ftc-energy": {
   "last_ok": "",
@@ -84,158 +84,158 @@
   "checked": "2026-11-16"
  },
  "nenergy": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 20,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "nenergy-news": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 20,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "natcatal": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 20,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "chemrxiv": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 20,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "gov-zhengce": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 17,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "cctv-china": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 1,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "thepaper": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
-  "last_count": 42,
+  "last_count": 38,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "guancha-intl": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 31,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "cctv-world": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 1,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "huanqiu": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 40,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "moe": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 17,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "chinanews": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 40,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "sciencenet": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 40,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "retractionwatch": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 10,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "the-news": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 34,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "caixin": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 40,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "nbd": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 40,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "kr36": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 20,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "jacs": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 20,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "angew": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 20,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "acscatal": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 20,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "ees": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 20,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "nea": {
   "last_ok": "",
@@ -245,116 +245,116 @@
   "checked": "2026-11-16"
  },
  "joule": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 15,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "canarymedia-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 100,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "pv-tech-org": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 300,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "reneweconomy-com-au": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 10,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "windpowermonthly-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 20,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "woodmac-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 3,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "ne21-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "evobserver-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 13,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "evpartner-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "solarbe-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "trellis-net": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 10,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "heatmap-news": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 6,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "iigf-cufe-edu-cn": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "cen-acs-org": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
-  "last_count": 25,
+  "last_count": 26,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "sciencedaily-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 60,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "arxiv-org": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 34,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "efmlab-com": {
   "last_ok": "2026-11-17",
@@ -364,11 +364,11 @@
   "checked": "2026-11-17"
  },
  "linkresearcher-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "scimaterials-cn": {
   "last_ok": "2026-11-17",
@@ -378,109 +378,109 @@
   "checked": "2026-11-17"
  },
  "banyuetan-org": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "ndrc-gov-cn": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "qstheory-cn": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "cgtn-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "euraxess-ec-europa-eu": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
-  "last_count": 8,
+  "last_count": 9,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "insidehighered-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 10,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "natureindex-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "topuniversities-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 10,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "universityworldnews-co": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "wonkhe-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 25,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "stdaily-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "gaoxiaojob-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "barrons-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 100,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "fortune-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 10,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "theinformation-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 20,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "caijing-com-cn": {
   "last_ok": "2026-11-17",
@@ -490,122 +490,122 @@
   "checked": "2026-11-22"
  },
  "latepost-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 9,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "huxiu-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 100,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "weeklyonstock-com": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "globaltimes": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
-  "last_count": 20,
+  "last_count": 21,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "zaobao": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "fortunechina": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "pedaily": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "cnenergynews": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "cgtn": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 35,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "un-news-zh": {
-  "last_ok": "2026-12-13",
-  "fail_streak": 0,
-  "last_count": 27,
-  "last_error": "",
-  "checked": "2026-12-13"
- },
- "reuters-world": {
-  "last_ok": "2026-12-13",
-  "fail_streak": 0,
-  "last_count": 100,
-  "last_error": "",
-  "checked": "2026-12-13"
- },
- "economist": {
-  "last_ok": "2026-12-13",
-  "fail_streak": 0,
-  "last_count": 94,
-  "last_error": "",
-  "checked": "2026-12-13"
- },
- "isw": {
-  "last_ok": "2026-12-13",
-  "fail_streak": 0,
-  "last_count": 19,
-  "last_error": "",
-  "checked": "2026-12-13"
- },
- "fa": {
-  "last_ok": "2026-12-13",
-  "fail_streak": 0,
-  "last_count": 20,
-  "last_error": "",
-  "checked": "2026-12-13"
- },
- "aljazeera": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 25,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
+ },
+ "reuters-world": {
+  "last_ok": "2026-12-14",
+  "fail_streak": 0,
+  "last_count": 85,
+  "last_error": "",
+  "checked": "2026-12-14"
+ },
+ "economist": {
+  "last_ok": "2026-12-14",
+  "fail_streak": 0,
+  "last_count": 82,
+  "last_error": "",
+  "checked": "2026-12-14"
+ },
+ "isw": {
+  "last_ok": "2026-12-14",
+  "fail_streak": 0,
+  "last_count": 15,
+  "last_error": "",
+  "checked": "2026-12-14"
+ },
+ "fa": {
+  "last_ok": "2026-12-14",
+  "fail_streak": 0,
+  "last_count": 20,
+  "last_error": "",
+  "checked": "2026-12-14"
+ },
+ "aljazeera": {
+  "last_ok": "2026-12-14",
+  "fail_streak": 0,
+  "last_count": 25,
+  "last_error": "",
+  "checked": "2026-12-14"
  },
  "scmp-china": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 50,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  },
  "scmp-world": {
-  "last_ok": "2026-12-13",
+  "last_ok": "2026-12-14",
   "fail_streak": 0,
   "last_count": 50,
   "last_error": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  }
 }
